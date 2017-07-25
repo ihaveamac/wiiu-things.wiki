@@ -1,0 +1,57 @@
+FST, "Filesystem Table", is the format that Wii U title contents are stored in. Used for digital and disc contents.
+
+Some information from the [http://wiiubrew.org/wiki/FST WiiUBrew FST page], some from cdecrypt with assistance from MarcusD. Numbers are big-endian.
+
+Python parser can be found in [https://github.com/ihaveamac/wiiu-things/blob/master/wiiu_extract.py <code>wiiu_things.py</code>].
+
+== FST Header ==
+{| class="wikitable"
+|-
+! Offset !! Size !! Description
+|-
+| <code>0x0</code> || <code>0x4</code>
+| <code>'FST\0'</code> magic
+|-
+| <code>0x4</code> || <code>0x8</code>
+| Size of entries in secondary header, usually <code>0x20</code>
+|-
+| <code>0x8</code> || <code>0xC</code>
+| Amount of entries in secondary header
+|-
+| <code>0xC</code> || <code>0x14</code>
+| Unused
+|}
+
+== Secondary header ==
+Lists contents. Index corresponds with an entry in the [http://3dbrew.org/wiki/Title_metadata#Content_chunk_records TMD content chunk records].
+
+{| class="wikitable"
+|-
+! Offset !! Size !! Description
+|-
+| <code>0x0</code> || <code>0x4</code>
+| Offset in <code>0x8000</code>(<code>32768</code>) sectors (e.g. <code>0x2</code> = <code>0x10000</code>). Probably only useful for disc contents, but not tested what happens if always zero.
+|-
+| <code>0x4</code> || <code>0x4</code>
+| Unknown? NUSPacker seems to know what to put here
+|-
+| <code>0x8</code> || <code>0x8</code>
+| Title ID; only seems to be used for contents containing files in <code>/content</code>.
+|-
+| <code>0x10</code> || <code>0x4</code>
+| Group ID; not always used. Values can be <code>0x400</code>, part of the Title ID(<code>tid >> 8 & 0xFFFF</code>), or something else.
+|-
+| <code>0x14</code> || <code>0x2</code>
+| Flags
+* <code>0x000</code>: first content with FST header
+* <code>0x100</code>: content without hash tree
+* <code>0x200</code>: content with hash tree
+|-
+| <code>0x16</code> || <code>0xA</code>
+| Unused(all zero)
+|}
+
+Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite tid being <code>0005000010102000</code>. System titles seem to be limited to nothing/<code>0x400</code>.
+
+== File entries ==
+todo, read script above
