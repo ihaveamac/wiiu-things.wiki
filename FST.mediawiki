@@ -13,7 +13,7 @@ Python parser can be found in [https://github.com/ihaveamac/wiiu-things/blob/mas
 | <code>'FST\0'</code> magic
 |-
 | <code>0x4</code> || <code>0x8</code>
-| Size of entries in secondary header, usually <code>0x20</code>
+| Unknown, usually <code>0x20</code> (size of entries in secondary header). Seen as <code>0x1</code> for things like OSv10.
 |-
 | <code>0x8</code> || <code>0xC</code>
 | Amount of entries in secondary header
@@ -30,7 +30,7 @@ Lists contents. Index corresponds with an entry in the [http://3dbrew.org/wiki/T
 ! Offset !! Size !! Description
 |-
 | <code>0x0</code> || <code>0x4</code>
-| Offset in <code>0x8000</code>(<code>32768</code>) sectors (e.g. <code>0x2</code> = <code>0x10000</code>). Probably only useful for disc contents, but not tested what happens if always zero.
+| Offset in <code>0x8000</code>(<code>32768</code>) sectors (e.g. <code>0x2</code> = <code>0x10000</code>). Probably only useful for disc contents. Some titles like OSv10 don't seem to use this.
 |-
 | <code>0x4</code> || <code>0x4</code>
 | Unknown? NUSPacker seems to know what to put here
