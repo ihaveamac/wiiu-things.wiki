@@ -53,5 +53,20 @@ Lists contents. Index corresponds with an entry in the [http://3dbrew.org/wiki/T
 
 Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite tid being <code>0005000010102000</code>. System titles seem to be limited to nothing/<code>0x400</code>.
 
+== File entries header ==
+{| class="wikitable"
+|-
+! Offset !! Size !! Description
+|-
+| <code>0x0</code> || <code>0x8</code>
+| Unknown, probably unused
+|-
+| <code>0x8</code> || <code>0x4</code>
+| Total file entries
+|-
+| <code>0xC</code> || <code>0x4</code>
+| Unknown, probably unused
+|}
+
 == File entries ==
 todo, read script above
