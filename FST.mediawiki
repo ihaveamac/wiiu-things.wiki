@@ -99,3 +99,6 @@ Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite 
 | <code>0xE</code> || <code>0x2</code>
 | Content index, corresponding with content index in TMD
 |}
+
+== Name entry table ==
+Null-terminated item names. Offsets are found in file entries in the above header.
