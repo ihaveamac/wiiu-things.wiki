@@ -12,10 +12,10 @@ Python parser can be found in [https://github.com/ihaveamac/wiiu-things/blob/mas
 | <code>0x0</code> || <code>0x4</code>
 | <code>'FST\0'</code> magic
 |-
-| <code>0x4</code> || <code>0x8</code>
+| <code>0x4</code> || <code>0x4</code>
 | Unknown, usually <code>0x20</code> (size of entries in secondary header). Seen as <code>0x1</code> for things like OSv10.
 |-
-| <code>0x8</code> || <code>0xC</code>
+| <code>0x8</code> || <code>0x4</code>
 | Amount of entries in secondary header
 |-
 | <code>0xC</code> || <code>0x14</code>
