@@ -4,7 +4,8 @@ Some information from the [http://wiiubrew.org/wiki/FST WiiUBrew FST page], some
 
 Python parser can be found in [https://github.com/ihaveamac/wiiu-things/blob/master/wiiu_extract.py <code>wiiu_extract.py</code>].
 
-== FST Header ==
+= FST contents =
+== Header ==
 {| class="wikitable"
 |-
 ! Offset !! Size !! Description
@@ -103,5 +104,5 @@ Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite 
 == Name entry table ==
 Null-terminated item names. Offsets are found in file entries in the above header.
 
-=== Hash tree ===
+= Hash tree =
 WIP. it sucks.
