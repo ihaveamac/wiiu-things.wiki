@@ -98,7 +98,7 @@ Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite 
 * <code>0x400</code>: content has hash tree, used for items in <code>/content</code>
 |-
 | <code>0xE</code> || <code>0x2</code>
-| Content index, corresponding with content index in TMD
+| Content index; corresponds with an entry in the [http://3dbrew.org/wiki/Title_metadata#Content_chunk_records TMD content chunk records]
 |}
 
 == Name entry table ==
