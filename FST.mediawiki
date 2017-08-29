@@ -2,7 +2,7 @@ FST, "Filesystem Table", is the format that Wii U title contents are stored in. 
 
 Some information from the [http://wiiubrew.org/wiki/FST WiiUBrew FST page], some from cdecrypt with assistance from MarcusD. Numbers are big-endian.
 
-Python parser can be found in [https://github.com/ihaveamac/wiiu-things/blob/master/wiiu_extract.py <code>wiiu_things.py</code>].
+Python parser can be found in [https://github.com/ihaveamac/wiiu-things/blob/master/wiiu_extract.py <code>wiiu_extract.py</code>].
 
 == FST Header ==
 {| class="wikitable"
