@@ -84,7 +84,7 @@ Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite 
 | Name offset, relative to start of name entry table offset
 |-
 | <code>0x4</code> || <code>0x4</code>
-| File offset, in sectors of <code>0x20</code> (e.g. <code>0x2</code> = <code>0x40</code>), or bytes if <code>(flags & 4)</code>
+| File offset, in sectors of <code>0x20</code> (e.g. <code>0x2</code> = <code>0x40</code>), or bytes if <code>(flags & 4)</code>. Non-inclusive of content hash tree.
 |-
 | <code>0x8</code> || <code>0x4</code>
 | File size, in bytes
@@ -102,3 +102,6 @@ Group ID was seen to be <code>0x10000</code> in Nintendo Land disc FST, despite 
 
 == Name entry table ==
 Null-terminated item names. Offsets are found in file entries in the above header.
+
+=== Hash tree ===
+WIP. it sucks.
