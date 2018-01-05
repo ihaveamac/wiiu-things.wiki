@@ -34,7 +34,7 @@ Lists contents. Index corresponds with an entry in the [http://3dbrew.org/wiki/T
 | Offset in <code>0x8000</code>(<code>32768</code>) sectors (e.g. <code>0x2</code> = <code>0x10000</code>). Probably only useful for disc contents. Some titles like OSv10 don't seem to use this.
 |-
 | <code>0x4</code> || <code>0x4</code>
-| Unknown? NUSPacker seems to know what to put here
+| Related to size - TODO: put more details here
 |-
 | <code>0x8</code> || <code>0x8</code>
 | Title ID; only seems to be used for contents containing files in <code>/content</code>.
